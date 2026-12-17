@@ -5,32 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Javin Softwares — Business Software Built for India</title>
     <meta name="description" content="Eleven purpose-built products: Medical ERP, POS, ERP, Finance, Chit Fund, Pawn Broking, HRMS, Fabricare ERP, Agri ERP, Mobile Apps and AI Chatbot. Available in English and Tamil.">
-    
+    <meta name="theme-color" content="#0f1b3d">
+    <link rel="icon" type="image/png" href="Logo_transparent.png">
+
+    <!-- Bootstrap CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <!-- இங்கு லோகோவின் பெயர் சரியாக மாற்றப்பட்டுள்ளது -->
-                <img src="Logo_transparent.png" alt="Javin Corp Logo" style="height: 70px; width: auto; object-fit: contain;">
+                <img src="Logo_transparent.png" alt="Javin Corp Logo">
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav align-items-center gap-3">
+                <ul class="navbar-nav align-items-lg-center gap-lg-2">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#products">Products</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
-                    <li class="nav-item"><a class="nav-link text-gold fw-bold" href="download.html" style="border-bottom: 2px solid var(--gold);">Javin Softwares</a></li>
-                    <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#why">Why Javin</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="download.html" aria-current="page">Javin Softwares</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
                     <li class="nav-item">
-                        <a href="tel:+919962985155" class="btn btn-outline-navy ms-3 d-flex align-items-center gap-2">
-                            <i class="bi bi-telephone-fill"></i> +91 99629 85155
+                        <a href="tel:+919962985155" class="btn btn-outline-navy ms-lg-3 d-flex align-items-center gap-2">
+                            <i class="bi bi-telephone-fill" aria-hidden="true"></i> +91 99629 85155
                         </a>
                     </li>
                 </ul>
@@ -38,52 +44,64 @@
         </div>
     </nav>
 
-    <!-- Hero Section (With Background Image) -->
-    <section class="hero-section" style="padding: 140px 0 120px; background: linear-gradient(rgba(0, 86, 179, 0.9), rgba(0, 0, 0, 0.75)), url('images/javin-softwares.jpg') center/cover no-repeat;">
+    <main>
+    <!-- Hero -->
+    <section class="hero">
         <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-8 text-start">
-                    <span class="badge border border-warning text-warning rounded-pill px-3 py-2 mb-4" style="letter-spacing: 2px;"><i class="bi bi-stars me-1"></i> OUR PRODUCT SUITE</span>
-                    <h1 class="hero-title text-start mb-4 text-white">Javin Softwares</h1>
-                    <p class="lead mb-5 text-white" style="opacity: 0.9; max-width: 600px;">Eleven business platforms, engineered in India for Indian workflows. Available in <span class="text-gold fw-bold">English</span> and <span class="text-gold fw-bold">Tamil</span>.</p>
-                    
-                    <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" class="btn btn-gold fs-6 px-4 py-3">
-                        <i class="bi bi-whatsapp me-2"></i> Request a General Demo
-                    </a>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <span class="pill mb-4"><i class="bi bi-stars" aria-hidden="true"></i> Our Product Suite</span>
+                    <h1 class="hero-title">Javin Softwares</h1>
+                    <p class="hero-lead mb-4">Eleven business platforms, engineered in India for Indian workflows. Available in <span class="text-gold fw-bold">English</span> and <span class="text-gold fw-bold">Tamil</span>.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold fs-6 px-4 py-3">
+                            <i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Request a General Demo
+                        </a>
+                        <a href="#medical-erp" class="btn btn-ghost-light fs-6 px-4 py-3">Browse products <i class="bi bi-arrow-down ms-2" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="hero-visual">
+                        <img src="images/javin-softwares.jpg" width="1600" height="1200" alt="Business software dashboards shown on laptops" fetchpriority="high">
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Products Section -->
-    <section class="bg-offwhite py-5">
-        <div class="container mt-4">
-            
+    <section class="bg-offwhite">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="eyebrow">All Products</span>
+                <h2 class="section-header gold-underline">Eleven products, one software partner</h2>
+            </div>
+
             <!-- 1. Medical ERP -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="medical-erp" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-heart-pulse"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 01</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-heart-pulse"></i></div>
+                            <span class="product-label">Product 01</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Medical ERP</h2>
-                        <h5 class="text-gold mb-3">Intelligent Healthcare Management Platform</h5>
+                        <h3 class="product-tagline h5 mb-3">Intelligent Healthcare Management Platform</h3>
                         <p class="text-muted mb-4">End-to-end operations for pharmacies, clinics and hospitals — inventory, billing, prescriptions and compliance in one place.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Medical%20ERP" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Medical%20ERP" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pharmacy & inventory automation</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> OP / IP billing workflows</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Prescription & patient records</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST & regulatory compliance</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pharmacy & inventory automation</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> OP / IP billing workflows</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Prescription & patient records</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST & regulatory compliance</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -91,30 +109,30 @@
             </article>
 
             <!-- 2. POS -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="pos" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7 order-lg-2">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-upc-scan"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 02</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-upc-scan"></i></div>
+                            <span class="product-label">Product 02</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin POS</h2>
-                        <h5 class="text-gold mb-3">Lightning-fast Point-of-Sale for Retail & Hospitality</h5>
+                        <h3 class="product-tagline h5 mb-3">Lightning-fast Point-of-Sale for Retail & Hospitality</h3>
                         <p class="text-muted mb-4">A modern POS built for Indian retail — barcode billing, offers, table management and multi-outlet control.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20POS" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20POS" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5 order-lg-1">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Barcode & touch billing</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-outlet dashboards</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Restaurant table & KOT</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Offers, loyalty & vouchers</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Barcode & touch billing</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-outlet dashboards</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Restaurant table & KOT</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Offers, loyalty & vouchers</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -122,30 +140,30 @@
             </article>
 
             <!-- 3. ERP -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="erp" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-boxes"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 03</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-boxes"></i></div>
+                            <span class="product-label">Product 03</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin ERP</h2>
-                        <h5 class="text-gold mb-3">Unified Enterprise Resource Planning for Growing Businesses</h5>
+                        <h3 class="product-tagline h5 mb-3">Unified Enterprise Resource Planning for Growing Businesses</h3>
                         <p class="text-muted mb-4">Bring finance, inventory, sales and operations into a single source of truth designed for Indian SMEs.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20ERP" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20ERP" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Finance, inventory & sales</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Role-based access & workflows</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Real-time analytics dashboards</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Modular, scale-on-demand</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Finance, inventory & sales</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Role-based access & workflows</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Real-time analytics dashboards</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Modular, scale-on-demand</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -153,30 +171,30 @@
             </article>
 
             <!-- 4. Finance -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="finance" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7 order-lg-2">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-receipt"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 04</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-receipt"></i></div>
+                            <span class="product-label">Product 04</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Finance</h2>
-                        <h5 class="text-gold mb-3">Precision Financial Management & Accounting Suite</h5>
+                        <h3 class="product-tagline h5 mb-3">Precision Financial Management & Accounting Suite</h3>
                         <p class="text-muted mb-4">Modern accounting, GST filing and audit-ready reporting for finance teams and chartered accountants.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Finance" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Finance" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5 order-lg-1">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST-ready invoicing & filing</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Bank reconciliation</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch consolidation</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Audit-ready statements</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST-ready invoicing & filing</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Bank reconciliation</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch consolidation</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Audit-ready statements</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -184,30 +202,30 @@
             </article>
 
             <!-- 5. Chit Fund -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="chit-fund" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-bank"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 05</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-bank"></i></div>
+                            <span class="product-label">Product 05</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Chit Fund</h2>
-                        <h5 class="text-gold mb-3">Complete Chit Fund Management & Compliance Platform</h5>
+                        <h3 class="product-tagline h5 mb-3">Complete Chit Fund Management & Compliance Platform</h3>
                         <p class="text-muted mb-4">Digitize chit operations end-to-end — subscribers, auctions, collections and statutory reporting.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Chit%20Fund" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Chit%20Fund" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Subscriber & group management</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Auction & bidding workflow</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Collection & receipting</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Statutory reports & filings</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Subscriber & group management</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Auction & bidding workflow</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Collection & receipting</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Statutory reports & filings</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -215,30 +233,30 @@
             </article>
 
             <!-- 6. Pawn Broking -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="pawn-broking" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7 order-lg-2">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-coin"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 06</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-coin"></i></div>
+                            <span class="product-label">Product 06</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Pawn Broking</h2>
-                        <h5 class="text-gold mb-3">End-to-end Pawn Broking & Gold Loan Management</h5>
+                        <h3 class="product-tagline h5 mb-3">End-to-end Pawn Broking & Gold Loan Management</h3>
                         <p class="text-muted mb-4">Purpose-built for pawn brokers and gold loan companies — pledge, interest, renewal and auction in one system.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Pawn%20Broking" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Pawn%20Broking" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5 order-lg-1">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pledge & item tracking</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Interest & renewal automation</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch consolidation</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Auction & recovery workflow</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pledge & item tracking</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Interest & renewal automation</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch consolidation</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Auction & recovery workflow</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -246,30 +264,30 @@
             </article>
 
             <!-- 7. HRMS -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="hrms" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-person-badge"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 07</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-person-badge"></i></div>
+                            <span class="product-label">Product 07</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin HRMS</h2>
-                        <h5 class="text-gold mb-3">Intelligent Human Resource &amp; Payroll Management Platform</h5>
+                        <h3 class="product-tagline h5 mb-3">Intelligent Human Resource &amp; Payroll Management Platform</h3>
                         <p class="text-muted mb-4">Complete human resource, attendance, and payroll management solution designed to streamline workforce operations for growing businesses.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20HRMS" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20HRMS" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Employee onboarding &amp; digital records</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Biometric &amp; geo-tagged attendance tracking</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Automated salary, PF &amp; ESI payroll processing</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Leave, shift &amp; performance management</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Employee onboarding &amp; digital records</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Biometric &amp; geo-tagged attendance tracking</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Automated salary, PF &amp; ESI payroll processing</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Leave, shift &amp; performance management</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -277,30 +295,30 @@
             </article>
 
             <!-- 8. Fabricare ERP -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="fabricare-erp" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7 order-lg-2">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-tags"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 08</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-tags"></i></div>
+                            <span class="product-label">Product 08</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Fabricare ERP</h2>
-                        <h5 class="text-gold mb-3">End-to-End Laundry &amp; Dry-Cleaning Management Software</h5>
+                        <h3 class="product-tagline h5 mb-3">End-to-End Laundry &amp; Dry-Cleaning Management Software</h3>
                         <p class="text-muted mb-4">Specialized billing, garment tracking, and operations management software built for commercial laundries and dry-cleaning businesses.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Fabricare%20ERP" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Fabricare%20ERP" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5 order-lg-1">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Garment tagging, barcode &amp; order tracking</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Express billing &amp; customer SMS/WhatsApp alerts</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pickup, delivery &amp; route scheduling</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch &amp; franchise revenue reports</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Garment tagging, barcode &amp; order tracking</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Express billing &amp; customer SMS/WhatsApp alerts</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pickup, delivery &amp; route scheduling</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch &amp; franchise revenue reports</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -308,30 +326,30 @@
             </article>
 
             <!-- 9. Agri ERP -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="agri-erp" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-tree"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 09</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-tree"></i></div>
+                            <span class="product-label">Product 09</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Agri ERP</h2>
-                        <h5 class="text-gold mb-3">Smart Inventory &amp; Supply Chain ERP for Agribusinesses</h5>
+                        <h3 class="product-tagline h5 mb-3">Smart Inventory &amp; Supply Chain ERP for Agribusinesses</h3>
                         <p class="text-muted mb-4">Streamlined inventory, procurement, and distribution management software tailored for agricultural enterprises and agro-traders.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Agri%20ERP" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Agri%20ERP" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Batch-wise procurement &amp; stock management</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Farmer/vendor ledger &amp; mandi billing</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Cold storage &amp; warehouse tracking</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST compliance &amp; distribution analytics</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Batch-wise procurement &amp; stock management</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Farmer/vendor ledger &amp; mandi billing</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Cold storage &amp; warehouse tracking</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST compliance &amp; distribution analytics</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -339,30 +357,30 @@
             </article>
 
             <!-- 10. Mobile Apps -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="mobile-apps" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7 order-lg-2">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-phone"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 10</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-phone"></i></div>
+                            <span class="product-label">Product 10</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Mobile Apps</h2>
-                        <h5 class="text-gold mb-3">Custom Android Applications for On-the-Go Business Operations</h5>
+                        <h3 class="product-tagline h5 mb-3">Custom Android Applications for On-the-Go Business Operations</h3>
                         <p class="text-muted mb-4">Custom Android mobile applications engineered for seamless field operations, client engagement, and real-time business tracking.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Mobile%20Apps" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Mobile%20Apps" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5 order-lg-1">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Real-time ERP sync &amp; field sales tracking</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Offline billing &amp; instant receipt printing</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Role-based access &amp; push notifications</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> User-friendly Tamil and English interfaces</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Real-time ERP sync &amp; field sales tracking</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Offline billing &amp; instant receipt printing</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Role-based access &amp; push notifications</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> User-friendly Tamil and English interfaces</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
@@ -370,69 +388,81 @@
             </article>
 
             <!-- 11. AI Chatbot -->
-            <article class="card p-4 p-md-5 mb-5 border-0 shadow-sm">
+            <article id="ai-chatbot" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon fs-5" style="width: 45px; height: 45px; background: var(--navy); color: white; border-radius: 8px; display:flex; align-items:center; justify-content:center;"><i class="bi bi-robot"></i></div>
-                            <span class="text-gold fw-bold" style="letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">Product 11</span>
+                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-robot"></i></div>
+                            <span class="product-label">Product 11</span>
                         </div>
                         <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin AI Chatbot</h2>
-                        <h5 class="text-gold mb-3">Intelligent AI Chatbots for Customer Support &amp; Sales</h5>
+                        <h3 class="product-tagline h5 mb-3">Intelligent AI Chatbots for Customer Support &amp; Sales</h3>
                         <p class="text-muted mb-4">Custom AI-powered chatbot software that answers customer queries, captures leads, and automates support across WhatsApp and your website.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20AI%20Chatbot" target="_blank" class="btn bg-navy text-white px-4 py-2 rounded-3"><i class="bi bi-whatsapp me-2"></i> Request a demo</a>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20AI%20Chatbot" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
                     </div>
                     <div class="col-lg-5">
-                        <div class="p-4 rounded-4" style="background: rgba(0, 86, 179, 0.05); border: 1px solid rgba(0, 86, 179, 0.1);">
-                            <p class="text-uppercase fw-bold text-navy mb-3" style="font-size: 12px; letter-spacing: 1px;">Key Features</p>
+                        <div class="feature-panel p-4">
+                            <p class="feature-title mb-3">Key Features</p>
                             <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> 24/7 automated replies on WhatsApp &amp; website</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Lead capture, enquiry &amp; appointment booking</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Integration with Javin ERP, POS &amp; billing data</li>
-                                <li class="mb-2 d-flex"><i class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Conversational support in Tamil and English</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> 24/7 automated replies on WhatsApp &amp; website</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Lead capture, enquiry &amp; appointment booking</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Integration with Javin ERP, POS &amp; billing data</li>
+                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Conversational support in Tamil and English</li>
                             </ul>
                             <div class="d-flex gap-2">
-                                <span class="badge border border-navy text-navy bg-white">English</span>
-                                <span class="badge border border-navy text-navy bg-white">தமிழ்</span>
+                                <span class="badge lang-badge">English</span>
+                                <span class="badge lang-badge">தமிழ்</span>
                             </div>
                         </div>
                     </div>
                 </div>
             </article>
 
+            <div class="cta-band p-4 p-md-5 text-center">
+                <h2 class="section-header mb-2">Not sure which product fits your business?</h2>
+                <p class="mb-4 fs-5">Talk to our team on WhatsApp and we will help you choose.</p>
+                <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold px-4 py-2"><i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Request a Demo</a>
+            </div>
+
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-navy text-white pt-5 pb-3">
+    <footer class="site-footer pt-5 pb-3" id="contact">
         <div class="container">
-            <div class="row mb-4">
-                <div class="col-md-6 mb-4">
-                    <h3 class="font-heading text-gold mb-3">Javin Corp</h3>
-                    <p style="opacity: 0.7; max-width: 400px;">Business solutions that drive growth — proprietary software, corporate real estate, enterprise ERP and workspace expansion across South India.</p>
+            <div class="row mb-4 g-4">
+                <div class="col-md-6 col-lg-5">
+                    <h2 class="footer-brand h3 mb-3">Javin Corp</h2>
+                    <p style="opacity: 0.75; max-width: 400px;">Software company building business software, custom applications and AI solutions for businesses across South India — available in English and Tamil.</p>
+                    <ul class="footer-links mt-3">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="download.html">Javin Softwares — all 11 products</a></li>
+                        <li><a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener">Request a demo on WhatsApp</a></li>
+                    </ul>
                 </div>
-                <div class="col-md-6 text-md-end">
-                    <h5 class="text-gold mb-3">Contact Us</h5>
-                    <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i> Mobile: <a href="tel:+919962985155" class="text-white text-decoration-none">+91 99629 85155</a></p>
-                    <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i> Landline: <a href="tel:+914565451413" class="text-white text-decoration-none">04565 451413</a></p>
-                    <p class="mb-3"><i class="bi bi-envelope-fill me-2"></i> contact@javincorp.co.in</p>
-                    <p class="mb-3"><i class="bi bi-geo-alt-fill me-2"></i> <span class="text-gold fw-semibold">Registered Office</span><br>
+                <div class="col-md-6 col-lg-6 offset-lg-1 text-md-end">
+                    <h2 class="footer-heading h5">Contact Us</h2>
+                    <p class="mb-1"><i class="bi bi-telephone-fill me-2" aria-hidden="true"></i> Mobile: <a href="tel:+919962985155" class="text-white text-decoration-none">+91 99629 85155</a></p>
+                    <p class="mb-1"><i class="bi bi-telephone-fill me-2" aria-hidden="true"></i> Landline: <a href="tel:+914565451413" class="text-white text-decoration-none">04565 451413</a></p>
+                    <p class="mb-3"><i class="bi bi-envelope-fill me-2" aria-hidden="true"></i> contact@javincorp.co.in</p>
+                    <p class="mb-3"><i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i> <span class="text-gold fw-semibold">Registered Office</span><br>
                         6th Street, Maruthi Nagar,<br>
                         Near Leader's School,<br>
                         Karaikudi, Tamil Nadu, India - 630002</p>
-                    <p><i class="bi bi-building me-2"></i> <span class="text-gold fw-semibold">Branch Offices</span><br>
+                    <p><i class="bi bi-building me-2" aria-hidden="true"></i> <span class="text-gold fw-semibold">Branch Offices</span><br>
                         Chennai, Coimbatore, Trichy, Madurai, Tirunelveli</p>
                 </div>
             </div>
-            <div class="border-top border-secondary pt-3 text-center" style="opacity: 0.5; font-size: 12px;">
-                <p>&copy; 2026 Javin Corp. All rights reserved. | Serving Chennai · Coimbatore · Trichy · Madurai · Tirunelveli</p>
+            <div class="border-top border-secondary pt-3 text-center footer-bottom">
+                <p class="mb-0">&copy; 2026 Javin Corp. All rights reserved. | Serving Chennai · Coimbatore · Trichy · Madurai · Tirunelveli</p>
             </div>
         </div>
     </footer>
 
     <!-- WhatsApp Float -->
-    <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20consultation." target="_blank" class="whatsapp-float">
-        <i class="bi bi-whatsapp"></i>
+    <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat with Javin Corp on WhatsApp">
+        <i class="bi bi-whatsapp" aria-hidden="true"></i>
     </a>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>

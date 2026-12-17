@@ -3,38 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Javin Corp — Business Solutions That Drive Growth</title>
-    <meta name="description" content="Proprietary software, corporate real estate, ERP and workspace expansion across South India. IWG, Marg ERP, Vyapar & BRIO partner.">
-    
+    <title>Javin Corp — Business Software, Custom Apps &amp; AI Solutions</title>
+    <meta name="description" content="Javin Corp is a software company building the Javin Softwares suite — 11 business products including ERP, POS, HRMS and AI Chatbot — plus custom CRM, ERP and mobile apps, in English and Tamil, across South India.">
+    <meta name="theme-color" content="#0f1b3d">
+    <link rel="icon" type="image/png" href="Logo_transparent.png">
+
     <!-- Bootstrap CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css" rel="stylesheet">
-    
+
     <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
         <div class="container">
-            <!-- Logo Fixed -->
             <a class="navbar-brand" href="index.html">
-                <img src="Logo_transparent.png" alt="Javin Corp Logo" style="height: 70px; width: auto; object-fit: contain;">
+                <img src="Logo_transparent.png" alt="Javin Corp Logo">
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav align-items-center gap-3">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <ul class="navbar-nav align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
                     <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-                    <li class="nav-item"><a class="nav-link text-gold fw-bold" href="download.html">Javin Softwares</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#why">Why Javin</a></li>
+                    <li class="nav-item"><a class="nav-link" href="download.html">Javin Softwares</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                     <li class="nav-item">
-                        <a href="tel:+919962985155" class="btn btn-outline-navy ms-3 d-flex align-items-center gap-2">
-                            <i class="bi bi-telephone-fill"></i> +91 99629 85155
+                        <a href="tel:+919962985155" class="btn btn-outline-navy ms-lg-3 d-flex align-items-center gap-2">
+                            <i class="bi bi-telephone-fill" aria-hidden="true"></i> +91 99629 85155
                         </a>
                     </li>
                 </ul>
@@ -42,251 +44,322 @@
         </div>
     </nav>
 
-    <!-- Hero Section (With Background Image) -->
-    <section class="hero-section" style="background: linear-gradient(rgba(0, 86, 179, 0.85), rgba(0, 0, 0, 0.7)), url('images/hero-office.jpg') center/cover no-repeat;">
+    <main>
+    <!-- Hero -->
+    <section class="hero">
         <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <span class="badge bg-transparent border border-warning text-warning rounded-pill px-3 py-2 mb-4" style="letter-spacing: 2px;">YOUR GROWTH PARTNER</span>
-                    <h1 class="hero-title">Business solutions <br>that <span>drive growth.</span></h1>
-                    <p class="lead mb-5 text-white" style="opacity: 0.9;">Proprietary software, corporate real estate, ERP and workspace expansion — delivered end-to-end across South India.</p>
-                    
-                    <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20consultation." target="_blank" class="btn btn-gold fs-5 px-4 py-2">
-                            <i class="bi bi-whatsapp me-2"></i> Get Consultation
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="pill mb-4"><i class="bi bi-code-slash" aria-hidden="true"></i> Software Company · South India</span>
+                    <h1 class="hero-title">Business software <br>that <span>drives growth.</span></h1>
+                    <p class="hero-lead mb-4">Javin Corp builds ready-to-use business software and custom applications — ERP, POS, billing, HRMS, mobile apps and AI chatbots — engineered for Indian businesses and available in English and Tamil.</p>
+
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold fs-5 px-4 py-2">
+                            <i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Request a Demo
                         </a>
-                        <a href="tel:+919962985155" class="btn btn-outline-light fs-5 px-4 py-2" style="border-width: 2px;">
-                            <i class="bi bi-telephone me-2"></i> Call Now
+                        <a href="download.html" class="btn btn-ghost-light fs-5 px-4 py-2">
+                            Explore Products <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
                         </a>
                     </div>
 
-                    <div class="mt-5 text-uppercase text-white" style="font-size: 12px; opacity: 0.8; letter-spacing: 1px;">
-                        <i class="bi bi-geo-alt-fill text-warning me-1"></i> Serving: Chennai &bull; Coimbatore &bull; Trichy &bull; Madurai &bull; Tirunelveli
+                    <ul class="hero-points">
+                        <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> 11 ready-to-use products</li>
+                        <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> English &amp; தமிழ்</li>
+                        <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Local support across South India</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <img src="images/javin-softwares.jpg" width="1600" height="1200" alt="Business software dashboards shown on laptops" fetchpriority="high">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Trust Bar -->
-    <div class="bg-white py-3 border-bottom">
-        <div class="container text-center">
-            <span class="text-muted small text-uppercase fw-bold me-3" style="letter-spacing: 1px;">Trusted Partnerships:</span>
-            <span class="fw-bold text-navy me-3">Javin Softwares</span> &bull; 
-            <span class="fw-bold text-navy mx-3">IWG / Regus</span> &bull; 
-            <span class="fw-bold text-navy mx-3">Marg ERP</span> &bull; 
-            <span class="fw-bold text-navy mx-3">Vyapar</span> &bull; 
-            <span class="fw-bold text-navy ms-3">BRIO</span>
-        </div>
-    </div>
+    <!-- Products -->
+    <section id="products" class="bg-offwhite">
+        <div class="container">
+            <div class="showcase p-4 p-md-5">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-5">
+                        <span class="pill mb-3">Our Own Product Suite</span>
+                        <h2 class="display-5 mb-3">Javin Softwares</h2>
+                        <p class="mb-4">Our proprietary software suite — eleven purpose-built products, available in English and Tamil, engineered for Indian businesses.</p>
+                        <a href="download.html" class="btn btn-gold"><i class="bi bi-arrow-right-circle me-2" aria-hidden="true"></i> Explore all 11 products</a>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="row g-3">
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-heart-pulse" aria-hidden="true"></i> Medical ERP</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-upc-scan" aria-hidden="true"></i> POS System</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-boxes" aria-hidden="true"></i> Javin ERP</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-receipt" aria-hidden="true"></i> Finance Software</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-bank" aria-hidden="true"></i> Chit Fund</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-coin" aria-hidden="true"></i> Pawn Broking</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-person-badge" aria-hidden="true"></i> HRMS</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-tags" aria-hidden="true"></i> Fabricare ERP</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-tree" aria-hidden="true"></i> Agri ERP</div></div>
+                                    <div class="col-sm-6"><div class="product-chip"><i class="bi bi-phone" aria-hidden="true"></i> Mobile Apps</div></div>
+                                    <div class="col-sm-6 offset-sm-3"><div class="product-chip"><i class="bi bi-robot" aria-hidden="true"></i> AI Chatbot</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-    <!-- Strategic Verticals -->
-    <section id="services" class="bg-offwhite">
+            <div class="text-center mt-5 pt-lg-4 mb-5">
+                <span class="eyebrow">Products</span>
+                <h2 class="section-header gold-underline">Software for every kind of business</h2>
+                <p class="section-subtitle mt-3 mx-auto" style="max-width: 700px;">From pharmacies and retail stores to finance teams, chit funds, laundries and agribusinesses — pick the Javin product built for your industry.</p>
+            </div>
+            <div class="row g-3 g-lg-4 product-grid">
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-heart-pulse" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 01</span>Javin Medical ERP</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-upc-scan" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 02</span>Javin POS</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-boxes" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 03</span>Javin ERP</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-receipt" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 04</span>Javin Finance</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-bank" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 05</span>Javin Chit Fund</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-coin" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 06</span>Javin Pawn Broking</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-person-badge" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 07</span>Javin HRMS</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-tags" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 08</span>Javin Fabricare ERP</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-tree" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 09</span>Javin Agri ERP</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-phone" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 10</span>Javin Mobile Apps</span>
+                    </a>
+                </div>
+                <div class="col-sm-6 col-lg-4 offset-lg-4">
+                    <a class="product-tile" href="download.html">
+                        <span class="tile-icon"><i class="bi bi-robot" aria-hidden="true"></i></span>
+                        <span><span class="num">PRODUCT 11</span>Javin AI Chatbot</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-white">
         <div class="container">
             <div class="text-center mb-5">
-                <p class="text-gold text-uppercase fw-bold mb-1" style="letter-spacing: 2px; font-size: 12px;">What We Do</p>
-                <h2 class="section-header gold-underline">Our Strategic Business Verticals</h2>
-                <p class="section-subtitle mt-3 mx-auto" style="max-width: 700px;">Seven verticals — one owned product suite and six trusted partnerships — engineered for how Indian businesses actually operate.</p>
+                <span class="eyebrow">What We Do</span>
+                <h2 class="section-header gold-underline">Software products and custom development</h2>
+                <p class="section-subtitle mt-3 mx-auto" style="max-width: 700px;">Use a ready Javin product, or have us build software that fits the way your team already works.</p>
             </div>
 
             <div class="row g-4">
-                <!-- 1. Featured Card: Javin Softwares -->
-                <div class="col-12">
-                    <div class="card featured-card p-4 p-md-5">
-                        <div class="row align-items-center">
-                            <div class="col-lg-5 mb-4 mb-lg-0">
-                                <span class="badge border border-warning text-warning rounded-pill px-3 py-1 mb-3">Our Own Product Suite</span>
-                                <h3 class="card-title display-5 mb-3 text-white">Javin Softwares</h3>
-                                <p class="mb-4 text-white" style="opacity: 0.8;">Our proprietary software suite — eleven purpose-built products, available in English and Tamil, engineered for Indian businesses.</p>
-                                <a href="download.html" class="btn btn-gold"><i class="bi bi-arrow-right-circle me-2"></i> Explore all 11 products</a>
-                            </div>
-                            <div class="col-lg-7">
-                                <div class="row g-3">
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-heart-pulse text-warning me-2"></i> Medical ERP</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-upc-scan text-warning me-2"></i> POS System</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-boxes text-warning me-2"></i> Javin ERP</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-receipt text-warning me-2"></i> Finance Software</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-bank text-warning me-2"></i> Chit Fund</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-coin text-warning me-2"></i> Pawn Broking</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-person-badge text-warning me-2"></i> HRMS</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-tags text-warning me-2"></i> Fabricare ERP</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-tree text-warning me-2"></i> Agri ERP</div></div>
-                                    <div class="col-sm-6"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-phone text-warning me-2"></i> Mobile Apps</div></div>
-                                    <div class="col-sm-6 offset-sm-3"><div class="p-3 border rounded bg-white bg-opacity-10 text-white"><i class="bi bi-robot text-warning me-2"></i> AI Chatbot</div></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 2. Custom CRM & ERP (Image Added) -->
                 <div class="col-md-6 col-lg-4">
-                    <div class="card p-0 overflow-hidden h-100">
-                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="CRM Software" class="w-100" style="height: 180px; object-fit: cover;">
-                        <div class="p-4 bg-white">
-                            <h4 class="card-title mt-2">Customized CRM & ERP</h4>
-                            <p class="text-muted small mb-3">Tailor-made platforms designed to fit the way your team already works.</p>
-                            <ul class="list-unstyled small text-muted">
-                                <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2"></i> Lead & Customer Mgmt</li>
-                                <li><i class="bi bi-check-circle-fill text-gold me-2"></i> Inventory & Billing</li>
-                            </ul>
-                        </div>
+                    <div class="card service-card p-4 h-100">
+                        <span class="icon-tile"><i class="bi bi-grid-1x2" aria-hidden="true"></i></span>
+                        <h3 class="card-title">Javin Softwares Suite</h3>
+                        <p class="text-muted mb-3">Eleven purpose-built business products, from Medical ERP and POS to HRMS, Fabricare ERP, Agri ERP and AI Chatbot.</p>
+                        <ul class="list-unstyled small text-muted mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> Industry-specific ERP &amp; billing</li>
+                            <li><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> English &amp; Tamil interfaces</li>
+                        </ul>
+                        <a href="download.html" class="fw-semibold text-navy mt-auto">View all products <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
                     </div>
                 </div>
-
-                <!-- 3. Property Leasing (With Image) -->
                 <div class="col-md-6 col-lg-4">
-                    <div class="card p-0 overflow-hidden h-100">
-                        <img src="images/property.jpg" alt="Property Leasing" class="w-100" style="height: 180px; object-fit: cover;">
-                        <div class="p-4 bg-white">
-                            <h4 class="card-title mt-2">Property & Leasing</h4>
-                            <p class="text-muted small mb-3">Full-service commercial real estate — sourcing, acquisition and enterprise leasing.</p>
-                            <ul class="list-unstyled small text-muted">
-                                <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2"></i> Commercial Acquisition</li>
-                                <li><i class="bi bi-check-circle-fill text-gold me-2"></i> Corporate Tenant Sourcing</li>
-                            </ul>
-                        </div>
+                    <div class="card service-card p-4 h-100">
+                        <span class="icon-tile"><i class="bi bi-sliders" aria-hidden="true"></i></span>
+                        <h3 class="card-title">Customized CRM &amp; ERP</h3>
+                        <p class="text-muted mb-3">Tailor-made platforms designed to fit the way your team already works.</p>
+                        <ul class="list-unstyled small text-muted mb-0">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> Lead &amp; Customer Mgmt</li>
+                            <li><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> Inventory &amp; Billing</li>
+                        </ul>
                     </div>
                 </div>
-
-                <!-- 4. IWG Partner (With Image) -->
                 <div class="col-md-6 col-lg-4">
-                    <div class="card p-0 overflow-hidden h-100">
-                        <img src="images/coworking.jpg" alt="Coworking IWG" class="w-100" style="height: 180px; object-fit: cover;">
-                        <div class="p-4 bg-white">
-                            <div class="d-flex justify-content-between align-items-start mb-2">
-                                <h4 class="card-title mt-2">IWG Channel Partner</h4>
-                                <span class="badge bg-light text-secondary border mt-2">Partner</span>
-                            </div>
-                            <p class="text-muted small mb-3">Workspace expansion partner for Regus, Spaces, HQ and Signature.</p>
-                            <ul class="list-unstyled small text-muted">
-                                <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2"></i> Workspace Expansion</li>
-                                <li><i class="bi bi-check-circle-fill text-gold me-2"></i> Landlord Engagement</li>
-                            </ul>
-                        </div>
+                    <div class="card service-card p-4 h-100">
+                        <span class="icon-tile"><i class="bi bi-phone" aria-hidden="true"></i></span>
+                        <h3 class="card-title">Mobile App Development</h3>
+                        <p class="text-muted mb-3">Custom Android mobile applications engineered for seamless field operations, client engagement, and real-time business tracking.</p>
+                        <ul class="list-unstyled small text-muted mb-0">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> Real-time ERP sync &amp; field sales tracking</li>
+                            <li><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> Offline billing &amp; instant receipt printing</li>
+                        </ul>
                     </div>
                 </div>
-
-                <!-- 5. Marg ERP (Image Added) -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="card p-0 overflow-hidden h-100">
-                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Marg ERP" class="w-100" style="height: 180px; object-fit: cover;">
-                        <div class="p-4 bg-white">
-                            <div class="d-flex justify-content-between align-items-start mb-2">
-                                <h4 class="card-title mt-2">Marg ERP</h4>
-                                <span class="badge bg-light text-secondary border mt-2">Master</span>
-                            </div>
-                            <p class="text-muted small mb-3">Certified Master Partner delivering consulting, implementation and support.</p>
-                            <ul class="list-unstyled small text-muted">
-                                <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2"></i> ERP Consulting & Setup</li>
-                                <li><i class="bi bi-check-circle-fill text-gold me-2"></i> User Training</li>
-                            </ul>
-                        </div>
+                <div class="col-md-6 col-lg-6">
+                    <div class="card service-card p-4 h-100">
+                        <span class="icon-tile"><i class="bi bi-robot" aria-hidden="true"></i></span>
+                        <h3 class="card-title">AI Chatbot Solutions</h3>
+                        <p class="text-muted mb-3">Custom AI-powered chatbot software that answers customer queries, captures leads, and automates support across WhatsApp and your website.</p>
+                        <ul class="list-unstyled small text-muted mb-0">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> 24/7 automated replies on WhatsApp &amp; website</li>
+                            <li><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> Conversational support in Tamil and English</li>
+                        </ul>
                     </div>
                 </div>
-
-                <!-- 6. Vyapar (Image Added) -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="card p-0 overflow-hidden h-100">
-                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=600&q=80" alt="Vyapar Software" class="w-100" style="height: 180px; object-fit: cover;">
-                        <div class="p-4 bg-white">
-                            <div class="d-flex justify-content-between align-items-start mb-2">
-                                <h4 class="card-title mt-2">Vyapar Software</h4>
-                                <span class="badge bg-light text-secondary border mt-2">Partner</span>
-                            </div>
-                            <p class="text-muted small mb-3">GST billing, inventory and business digitization for MSMEs.</p>
-                            <ul class="list-unstyled small text-muted">
-                                <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2"></i> GST Billing Solutions</li>
-                                <li><i class="bi bi-check-circle-fill text-gold me-2"></i> Inventory Management</li>
-                            </ul>
-                        </div>
+                <div class="col-md-12 col-lg-6">
+                    <div class="card service-card p-4 h-100">
+                        <span class="icon-tile"><i class="bi bi-headset" aria-hidden="true"></i></span>
+                        <h3 class="card-title">Implementation &amp; Local Support</h3>
+                        <p class="text-muted mb-3">On-ground teams and language support in English and Tamil.</p>
+                        <ul class="list-unstyled small text-muted mb-0">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> Deployment and support</li>
+                            <li><i class="bi bi-check-circle-fill text-gold me-2" aria-hidden="true"></i> Branches across Chennai, Coimbatore, Trichy, Madurai and Tirunelveli</li>
+                        </ul>
                     </div>
                 </div>
-
-                <!-- 7. BRIO (With Image) -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="card p-0 overflow-hidden h-100">
-                        <img src="images/smartboard.jpg" alt="BRIO Smartboard" class="w-100" style="height: 180px; object-fit: cover;">
-                        <div class="p-4 bg-white">
-                            <div class="d-flex justify-content-between align-items-start mb-2">
-                                <h4 class="card-title mt-2">BRIO Smart Board</h4>
-                                <span class="badge bg-light text-secondary border mt-2">Partner</span>
-                            </div>
-                            <p class="text-muted small mb-3">Interactive smart-board deployment for classrooms and boardrooms.</p>
-                            <ul class="list-unstyled small text-muted">
-                                <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2"></i> Corporate Digitization</li>
-                                <li><i class="bi bi-check-circle-fill text-gold me-2"></i> Training & Demo</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
-    <!-- Why Us Section -->
-    <section id="about" class="bg-white">
+    <!-- Industries -->
+    <section id="industries" class="bg-offwhite">
         <div class="container">
             <div class="text-center mb-5">
-                <p class="text-gold text-uppercase fw-bold mb-1" style="letter-spacing: 2px; font-size: 12px;">Why Javin</p>
-                <h2 class="section-header gold-underline">A partner that stays after go-live</h2>
+                <span class="eyebrow">Industries We Serve</span>
+                <h2 class="section-header gold-underline">Built around real Indian workflows</h2>
+            </div>
+            <div class="row g-3 justify-content-center">
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-heart-pulse" aria-hidden="true"></i> Pharmacies, Clinics &amp; Hospitals</div></div>
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-shop" aria-hidden="true"></i> Retail &amp; Hospitality</div></div>
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-buildings" aria-hidden="true"></i> Growing Businesses &amp; SMEs</div></div>
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-calculator" aria-hidden="true"></i> Finance Teams &amp; Chartered Accountants</div></div>
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-bank" aria-hidden="true"></i> Chit Fund Companies</div></div>
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-coin" aria-hidden="true"></i> Pawn Brokers &amp; Gold Loan Companies</div></div>
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-people" aria-hidden="true"></i> HR &amp; Payroll Teams</div></div>
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-tags" aria-hidden="true"></i> Laundries &amp; Dry Cleaners</div></div>
+                <div class="col-sm-6 col-lg-4"><div class="industry-chip"><i class="bi bi-tree" aria-hidden="true"></i> Agribusinesses &amp; Agro-Traders</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section id="why" class="bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="eyebrow">Why Javin</span>
+                <h2 class="section-header gold-underline">A software partner that stays after go-live</h2>
             </div>
             <div class="row g-4 text-center">
-                <div class="col-md-3">
-                    <i class="bi bi-award-fill fs-1 text-gold mb-3 d-block"></i>
-                    <h5 class="fw-bold text-navy">Proven Expertise</h5>
-                    <p class="text-muted small">Master partnerships with leading brands plus our own product suite.</p>
+                <div class="col-sm-6 col-lg-3">
+                    <span class="icon-tile"><i class="bi bi-window-stack" aria-hidden="true"></i></span>
+                    <h3 class="h5 fw-bold text-navy">Our Own Product Suite</h3>
+                    <p class="text-muted small">Eleven purpose-built products, available in English and Tamil.</p>
                 </div>
-                <div class="col-md-3">
-                    <i class="bi bi-geo-alt-fill fs-1 text-gold mb-3 d-block"></i>
-                    <h5 class="fw-bold text-navy">South India Footprint</h5>
+                <div class="col-sm-6 col-lg-3">
+                    <span class="icon-tile"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+                    <h3 class="h5 fw-bold text-navy">South India Footprint</h3>
                     <p class="text-muted small">Branches across Chennai, Coimbatore, Trichy, Madurai and Tirunelveli.</p>
                 </div>
-                <div class="col-md-3">
-                    <i class="bi bi-layers-fill fs-1 text-gold mb-3 d-block"></i>
-                    <h5 class="fw-bold text-navy">End-to-End Delivery</h5>
-                    <p class="text-muted small">From identification and acquisition to deployment and support.</p>
+                <div class="col-sm-6 col-lg-3">
+                    <span class="icon-tile"><i class="bi bi-layers-fill" aria-hidden="true"></i></span>
+                    <h3 class="h5 fw-bold text-navy">End-to-End Delivery</h3>
+                    <p class="text-muted small">From deployment to support.</p>
                 </div>
-                <div class="col-md-3">
-                    <i class="bi bi-headset fs-1 text-gold mb-3 d-block"></i>
-                    <h5 class="fw-bold text-navy">Local Support</h5>
+                <div class="col-sm-6 col-lg-3">
+                    <span class="icon-tile"><i class="bi bi-translate" aria-hidden="true"></i></span>
+                    <h3 class="h5 fw-bold text-navy">Local Support</h3>
                     <p class="text-muted small">On-ground teams and language support in English and Tamil.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-navy text-white pt-5 pb-3">
+    <!-- CTA -->
+    <section class="bg-offwhite pt-0">
         <div class="container">
-            <div class="row mb-4">
-                <div class="col-md-6 mb-4">
-                    <h3 class="font-heading text-gold mb-3">Javin Corp</h3>
-                    <p style="opacity: 0.7; max-width: 400px;">Business solutions that drive growth — proprietary software, corporate real estate, enterprise ERP and workspace expansion across South India.</p>
+            <div class="cta-band p-4 p-md-5 text-center text-lg-start">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <h2 class="section-header mb-2">See Javin software in action</h2>
+                        <p class="mb-0 fs-5">Request a demo on WhatsApp, or call us — our team will help you choose the right software for your business.</p>
+                    </div>
+                    <div class="col-lg-4 d-flex flex-column flex-sm-row flex-lg-column gap-3 justify-content-lg-end">
+                        <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold px-4 py-2"><i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Request a Demo</a>
+                        <a href="tel:+919962985155" class="btn btn-ghost-light px-4 py-2"><i class="bi bi-telephone me-2" aria-hidden="true"></i> +91 99629 85155</a>
+                    </div>
                 </div>
-                <div class="col-md-6 text-md-end">
-                    <h5 class="text-gold mb-3">Contact Us</h5>
-                    <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i> Mobile: <a href="tel:+919962985155" class="text-white text-decoration-none">+91 99629 85155</a></p>
-                    <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i> Landline: <a href="tel:+914565451413" class="text-white text-decoration-none">04565 451413</a></p>
-                    <p class="mb-3"><i class="bi bi-envelope-fill me-2"></i> contact@javincorp.co.in</p>
-                    <p class="mb-3"><i class="bi bi-geo-alt-fill me-2"></i> <span class="text-gold fw-semibold">Registered Office</span><br>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer pt-5 pb-3" id="contact">
+        <div class="container">
+            <div class="row mb-4 g-4">
+                <div class="col-md-6 col-lg-5">
+                    <h2 class="footer-brand h3 mb-3">Javin Corp</h2>
+                    <p style="opacity: 0.75; max-width: 400px;">Software company building business software, custom applications and AI solutions for businesses across South India — available in English and Tamil.</p>
+                    <ul class="footer-links mt-3">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="download.html">Javin Softwares — all 11 products</a></li>
+                        <li><a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener">Request a demo on WhatsApp</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-6 offset-lg-1 text-md-end">
+                    <h2 class="footer-heading h5">Contact Us</h2>
+                    <p class="mb-1"><i class="bi bi-telephone-fill me-2" aria-hidden="true"></i> Mobile: <a href="tel:+919962985155" class="text-white text-decoration-none">+91 99629 85155</a></p>
+                    <p class="mb-1"><i class="bi bi-telephone-fill me-2" aria-hidden="true"></i> Landline: <a href="tel:+914565451413" class="text-white text-decoration-none">04565 451413</a></p>
+                    <p class="mb-3"><i class="bi bi-envelope-fill me-2" aria-hidden="true"></i> contact@javincorp.co.in</p>
+                    <p class="mb-3"><i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i> <span class="text-gold fw-semibold">Registered Office</span><br>
                         6th Street, Maruthi Nagar,<br>
                         Near Leader's School,<br>
                         Karaikudi, Tamil Nadu, India - 630002</p>
-                    <p><i class="bi bi-building me-2"></i> <span class="text-gold fw-semibold">Branch Offices</span><br>
+                    <p><i class="bi bi-building me-2" aria-hidden="true"></i> <span class="text-gold fw-semibold">Branch Offices</span><br>
                         Chennai, Coimbatore, Trichy, Madurai, Tirunelveli</p>
                 </div>
             </div>
-            <div class="border-top border-secondary pt-3 text-center" style="opacity: 0.5; font-size: 12px;">
-                <p>&copy; 2026 Javin Corp. All rights reserved. | Serving Chennai · Coimbatore · Trichy · Madurai · Tirunelveli</p>
+            <div class="border-top border-secondary pt-3 text-center footer-bottom">
+                <p class="mb-0">&copy; 2026 Javin Corp. All rights reserved. | Serving Chennai · Coimbatore · Trichy · Madurai · Tirunelveli</p>
             </div>
         </div>
     </footer>
 
     <!-- WhatsApp Float -->
-    <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20consultation." target="_blank" class="whatsapp-float">
-        <i class="bi bi-whatsapp"></i>
+    <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat with Javin Corp on WhatsApp">
+        <i class="bi bi-whatsapp" aria-hidden="true"></i>
     </a>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
