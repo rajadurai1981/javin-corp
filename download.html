@@ -3,446 +3,520 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Javin Softwares — Business Software Built for India</title>
+    <title>Javin Softwares — 11 Business Software Products in Tamil and English</title>
     <meta name="description" content="Eleven purpose-built products: Medical ERP, POS, ERP, Finance, Chit Fund, Pawn Broking, HRMS, Fabricare ERP, Agri ERP, Mobile Apps and AI Chatbot. Available in English and Tamil.">
     <meta name="theme-color" content="#0f1b3d">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Javin Corp">
+    <meta property="og:title" content="Javin Softwares — 11 Business Software Products in Tamil and English">
+    <meta property="og:description" content="Eleven purpose-built products: Medical ERP, POS, ERP, Finance, Chit Fund, Pawn Broking, HRMS, Fabricare ERP, Agri ERP, Mobile Apps and AI Chatbot. Available in English and Tamil.">
     <link rel="icon" type="image/png" href="Logo_transparent.png">
+    <script>document.documentElement.classList.add('js');</script>
 
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Tamil:wght@400;600;700&amp;display=swap" rel="stylesheet">
     <!-- Bootstrap CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css" rel="stylesheet">
-
     <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
+    <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Main navigation">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <img src="Logo_transparent.png" alt="Javin Corp Logo">
+                <img src="Logo_transparent.png" alt="Javin Corp" width="160" height="52">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav align-items-lg-center gap-lg-2">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-lg-auto align-items-lg-center">
                     <li class="nav-item"><a class="nav-link" href="index.html#products">Products</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#cloud">Cloud &amp; SaaS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#education">Education</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#why">Why Javin</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="download.html" aria-current="page">Javin Softwares</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="download.html">Javin Softwares</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
-                    <li class="nav-item">
-                        <a href="tel:+919962985155" class="btn btn-outline-navy ms-lg-3 d-flex align-items-center gap-2">
-                            <i class="bi bi-telephone-fill" aria-hidden="true"></i> +91 99629 85155
-                        </a>
-                    </li>
                 </ul>
+                <div class="d-flex align-items-center gap-2 nav-actions">
+                    <a href="tel:+919962985155" class="btn btn-outline-navy nav-cta"><i class="bi bi-telephone-fill" aria-hidden="true"></i> +91 99629 85155</a>
+                    <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold nav-cta"><i class="bi bi-whatsapp" aria-hidden="true"></i> Request a Demo</a>
+                </div>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="main">
     <!-- Hero -->
-    <section class="hero">
+    <section class="hero compact">
         <div class="container">
             <div class="row align-items-center g-5">
                 <div class="col-lg-7">
-                    <span class="pill mb-4"><i class="bi bi-stars" aria-hidden="true"></i> Our Product Suite</span>
+                    <span class="hero-pill"><span class="tag">Our Product Suite</span> Built and supported by Javin Corp</span>
                     <h1 class="hero-title">Javin Softwares</h1>
-                    <p class="hero-lead mb-4">Eleven business platforms, engineered in India for Indian workflows. Available in <span class="text-gold fw-bold">English</span> and <span class="text-gold fw-bold">Tamil</span>.</p>
+                    <p class="hero-lead">Eleven business platforms, engineered in India for Indian workflows. Available in <span class="text-gold fw-bold">English</span> and <span class="text-gold fw-bold">Tamil</span>.</p>
                     <div class="d-flex gap-3 flex-wrap">
-                        <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold fs-6 px-4 py-3">
-                            <i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Request a General Demo
-                        </a>
-                        <a href="#medical-erp" class="btn btn-ghost-light fs-6 px-4 py-3">Browse products <i class="bi bi-arrow-down ms-2" aria-hidden="true"></i></a>
+                        <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold btn-lg"><i class="bi bi-whatsapp" aria-hidden="true"></i> Request a General Demo</a>
+                        <a href="#medical-erp" class="btn btn-ghost-light btn-lg">Browse products <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-5 d-none d-lg-block">
-                    <div class="hero-visual">
-                        <img src="images/javin-softwares.jpg" width="1600" height="1200" alt="Business software dashboards shown on laptops" fetchpriority="high">
+                    <nav class="suite" aria-label="Jump to a product">
+                        <a href="#medical-erp" title="Javin Medical ERP" aria-label="Javin Medical ERP" class="hl"><i class="bi bi-heart-pulse" aria-hidden="true"></i></a>
+                        <a href="#pos" title="Javin POS" aria-label="Javin POS"><i class="bi bi-upc-scan" aria-hidden="true"></i></a>
+                        <a href="#erp" title="Javin ERP" aria-label="Javin ERP"><i class="bi bi-boxes" aria-hidden="true"></i></a>
+                        <a href="#finance" title="Javin Finance" aria-label="Javin Finance"><i class="bi bi-receipt" aria-hidden="true"></i></a>
+                        <a href="#chit-fund" title="Javin Chit Fund" aria-label="Javin Chit Fund"><i class="bi bi-bank" aria-hidden="true"></i></a>
+                        <a href="#pawn-broking" title="Javin Pawn Broking" aria-label="Javin Pawn Broking"><i class="bi bi-coin" aria-hidden="true"></i></a>
+                        <a href="#hrms" title="Javin HRMS" aria-label="Javin HRMS"><i class="bi bi-person-badge" aria-hidden="true"></i></a>
+                        <a href="#fabricare-erp" title="Javin Fabricare ERP" aria-label="Javin Fabricare ERP"><i class="bi bi-tags" aria-hidden="true"></i></a>
+                        <a href="#agri-erp" title="Javin Agri ERP" aria-label="Javin Agri ERP"><i class="bi bi-tree" aria-hidden="true"></i></a>
+                        <a href="#mobile-apps" title="Javin Mobile Apps" aria-label="Javin Mobile Apps"><i class="bi bi-phone" aria-hidden="true"></i></a>
+                        <a href="#ai-chatbot" title="Javin AI Chatbot" aria-label="Javin AI Chatbot" class="hl"><i class="bi bi-robot" aria-hidden="true"></i></a>
+                        <a href="#custom" class="all">+ CUSTOM</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product index -->
+    <nav class="p-index" aria-label="Products on this page">
+        <div class="container">
+            <ul>
+                <li><a href="#medical-erp"><i class="bi bi-heart-pulse" aria-hidden="true"></i> Medical ERP</a></li>
+                <li><a href="#pos"><i class="bi bi-upc-scan" aria-hidden="true"></i> POS</a></li>
+                <li><a href="#erp"><i class="bi bi-boxes" aria-hidden="true"></i> ERP</a></li>
+                <li><a href="#finance"><i class="bi bi-receipt" aria-hidden="true"></i> Finance</a></li>
+                <li><a href="#chit-fund"><i class="bi bi-bank" aria-hidden="true"></i> Chit Fund</a></li>
+                <li><a href="#pawn-broking"><i class="bi bi-coin" aria-hidden="true"></i> Pawn Broking</a></li>
+                <li><a href="#hrms"><i class="bi bi-person-badge" aria-hidden="true"></i> HRMS</a></li>
+                <li><a href="#fabricare-erp"><i class="bi bi-tags" aria-hidden="true"></i> Fabricare ERP</a></li>
+                <li><a href="#agri-erp"><i class="bi bi-tree" aria-hidden="true"></i> Agri ERP</a></li>
+                <li><a href="#mobile-apps"><i class="bi bi-phone" aria-hidden="true"></i> Mobile Apps</a></li>
+                <li><a href="#ai-chatbot"><i class="bi bi-robot" aria-hidden="true"></i> AI Chatbot</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <section class="bg-paper">
+        <div class="container">
+            <div class="mb-5 text-center reveal">
+                <span class="eyebrow">All Products</span>
+                <h2 class="section-title">Eleven products, one software partner</h2>
+                <p class="section-lead">Every product is available in English and Tamil, and can be customised to your needs.</p>
+            </div>
+
+            <!-- 1. Javin Medical ERP -->
+            <article id="medical-erp" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">01</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-heart-pulse"></i></span>
+                            <span class="product-label">Product 01</span>
+                        </div>
+                        <h2>Javin Medical ERP</h2>
+                        <h3 class="product-tagline">Intelligent Healthcare Management Platform</h3>
+                        <p class="desc">End-to-end operations for pharmacies, clinics and hospitals — inventory, billing, prescriptions and compliance in one place.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Medical%20ERP" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Pharmacy &amp; inventory automation</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> OP / IP billing workflows</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Prescription &amp; patient records</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> GST &amp; regulatory compliance</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 2. Javin POS -->
+            <article id="pos" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">02</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7 order-lg-2">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-upc-scan"></i></span>
+                            <span class="product-label">Product 02</span>
+                        </div>
+                        <h2>Javin POS</h2>
+                        <h3 class="product-tagline">Lightning-fast Point-of-Sale for Retail &amp; Hospitality</h3>
+                        <p class="desc">A modern POS built for Indian retail — barcode billing, offers, table management and multi-outlet control.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20POS" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5 order-lg-1">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Barcode &amp; touch billing</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Multi-outlet dashboards</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Restaurant table &amp; KOT</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Offers, loyalty &amp; vouchers</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 3. Javin ERP -->
+            <article id="erp" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">03</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-boxes"></i></span>
+                            <span class="product-label">Product 03</span>
+                        </div>
+                        <h2>Javin ERP</h2>
+                        <h3 class="product-tagline">Unified Enterprise Resource Planning for Growing Businesses</h3>
+                        <p class="desc">Bring finance, inventory, sales and operations into a single source of truth designed for Indian SMEs.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20ERP" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Finance, inventory &amp; sales</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Role-based access &amp; workflows</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Real-time analytics dashboards</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Modular, scale-on-demand</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 4. Javin Finance -->
+            <article id="finance" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">04</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7 order-lg-2">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-receipt"></i></span>
+                            <span class="product-label">Product 04</span>
+                        </div>
+                        <h2>Javin Finance</h2>
+                        <h3 class="product-tagline">Precision Financial Management &amp; Accounting Suite</h3>
+                        <p class="desc">Modern accounting, GST filing and audit-ready reporting for finance teams and chartered accountants.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Finance" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5 order-lg-1">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> GST-ready invoicing &amp; filing</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Bank reconciliation</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Multi-branch consolidation</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Audit-ready statements</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 5. Javin Chit Fund -->
+            <article id="chit-fund" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">05</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-bank"></i></span>
+                            <span class="product-label">Product 05</span>
+                        </div>
+                        <h2>Javin Chit Fund</h2>
+                        <h3 class="product-tagline">Complete Chit Fund Management &amp; Compliance Platform</h3>
+                        <p class="desc">Digitize chit operations end-to-end — subscribers, auctions, collections and statutory reporting.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Chit%20Fund" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Subscriber &amp; group management</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Auction &amp; bidding workflow</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Collection &amp; receipting</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Statutory reports &amp; filings</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 6. Javin Pawn Broking -->
+            <article id="pawn-broking" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">06</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7 order-lg-2">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-coin"></i></span>
+                            <span class="product-label">Product 06</span>
+                        </div>
+                        <h2>Javin Pawn Broking</h2>
+                        <h3 class="product-tagline">End-to-end Pawn Broking &amp; Gold Loan Management</h3>
+                        <p class="desc">Purpose-built for pawn brokers and gold loan companies — pledge, interest, renewal and auction in one system.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Pawn%20Broking" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5 order-lg-1">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Pledge &amp; item tracking</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Interest &amp; renewal automation</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Multi-branch consolidation</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Auction &amp; recovery workflow</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 7. Javin HRMS -->
+            <article id="hrms" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">07</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-person-badge"></i></span>
+                            <span class="product-label">Product 07</span>
+                        </div>
+                        <h2>Javin HRMS</h2>
+                        <h3 class="product-tagline">Intelligent Human Resource &amp; Payroll Management Platform</h3>
+                        <p class="desc">Complete human resource, attendance, and payroll management solution designed to streamline workforce operations for growing businesses.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20HRMS" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Employee onboarding &amp; digital records</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Biometric &amp; geo-tagged attendance tracking</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Automated salary, PF &amp; ESI payroll processing</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Leave, shift &amp; performance management</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 8. Javin Fabricare ERP -->
+            <article id="fabricare-erp" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">08</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7 order-lg-2">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-tags"></i></span>
+                            <span class="product-label">Product 08</span>
+                        </div>
+                        <h2>Javin Fabricare ERP</h2>
+                        <h3 class="product-tagline">End-to-End Laundry &amp; Dry-Cleaning Management Software</h3>
+                        <p class="desc">Specialized billing, garment tracking, and operations management software built for commercial laundries and dry-cleaning businesses.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Fabricare%20ERP" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5 order-lg-1">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Garment tagging, barcode &amp; order tracking</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Express billing &amp; customer SMS/WhatsApp alerts</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Pickup, delivery &amp; route scheduling</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Multi-branch &amp; franchise revenue reports</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 9. Javin Agri ERP -->
+            <article id="agri-erp" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">09</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-tree"></i></span>
+                            <span class="product-label">Product 09</span>
+                        </div>
+                        <h2>Javin Agri ERP</h2>
+                        <h3 class="product-tagline">Smart Inventory &amp; Supply Chain ERP for Agribusinesses</h3>
+                        <p class="desc">Streamlined inventory, procurement, and distribution management software tailored for agricultural enterprises and agro-traders.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Agri%20ERP" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Batch-wise procurement &amp; stock management</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Farmer/vendor ledger &amp; mandi billing</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Cold storage &amp; warehouse tracking</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> GST compliance &amp; distribution analytics</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 10. Javin Mobile Apps -->
+            <article id="mobile-apps" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">10</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7 order-lg-2">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-phone"></i></span>
+                            <span class="product-label">Product 10</span>
+                        </div>
+                        <h2>Javin Mobile Apps</h2>
+                        <h3 class="product-tagline">Custom Android Applications for On-the-Go Business Operations</h3>
+                        <p class="desc">Custom Android mobile applications engineered for seamless field operations, client engagement, and real-time business tracking.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Mobile%20Apps" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5 order-lg-1">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Real-time ERP sync &amp; field sales tracking</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Offline billing &amp; instant receipt printing</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Role-based access &amp; push notifications</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> User-friendly Tamil and English interfaces</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- 11. Javin AI Chatbot -->
+            <article id="ai-chatbot" class="product-card reveal">
+                <span class="watermark" aria-hidden="true">11</span>
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="icon-tile"><i aria-hidden="true" class="bi bi-robot"></i></span>
+                            <span class="product-label">Product 11</span>
+                        </div>
+                        <h2>Javin AI Chatbot</h2>
+                        <h3 class="product-tagline">Intelligent AI Chatbots for Customer Support &amp; Sales</h3>
+                        <p class="desc">Custom AI-powered chatbot software that answers customer queries, captures leads, and automates support across WhatsApp and your website.</p>
+                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20AI%20Chatbot" target="_blank" rel="noopener" class="btn btn-navy"><i aria-hidden="true" class="bi bi-whatsapp"></i> Request a demo</a>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="feature-panel">
+                            <p class="feature-title">Key Features</p>
+                            <ul class="check-list mb-4">
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> 24/7 automated replies on WhatsApp &amp; website</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Lead capture, enquiry &amp; appointment booking</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Integration with Javin ERP, POS &amp; billing data</li>
+                                <li><i aria-hidden="true" class="bi bi-check-circle-fill"></i> Conversational support in Tamil and English</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <span class="lang-badge">English</span>
+                                <span class="lang-badge">தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Custom software -->
+            <div id="custom" class="card-x p-card custom p-4 p-lg-5 reveal">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <span class="p-num">CUSTOM SOFTWARE</span>
+                        <h2 class="mt-2 mb-2" style="color:#fff;">Don’t see exactly what you need?</h2>
+                        <p class="mb-0">We build customised business software, Android apps and SaaS products — in Tamil and English — for schools, colleges, play schools and businesses of every size.</p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold btn-lg"><i class="bi bi-whatsapp" aria-hidden="true"></i> Talk to us</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Products Section -->
-    <section class="bg-offwhite">
+    <!-- CTA -->
+    <section class="bg-paper pt-0" aria-label="Request a demo">
         <div class="container">
-            <div class="text-center mb-5">
-                <span class="eyebrow">All Products</span>
-                <h2 class="section-header gold-underline">Eleven products, one software partner</h2>
+            <div class="cta-band reveal">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <h2 class="mb-3">Not sure which product fits your business?</h2>
+                        <p class="mb-0">Tell us how you work — we will recommend the right Javin product, or customise one for you.</p>
+                    </div>
+                    <div class="col-lg-4 d-flex flex-column flex-sm-row flex-lg-column gap-3 align-items-stretch">
+                        <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold btn-lg"><i class="bi bi-whatsapp" aria-hidden="true"></i> Request a Demo</a>
+                        <a href="tel:+919962985155" class="btn btn-ghost-light btn-lg"><i class="bi bi-telephone" aria-hidden="true"></i> +91 99629 85155</a>
+                    </div>
+                </div>
             </div>
-
-            <!-- 1. Medical ERP -->
-            <article id="medical-erp" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-heart-pulse"></i></div>
-                            <span class="product-label">Product 01</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Medical ERP</h2>
-                        <h3 class="product-tagline h5 mb-3">Intelligent Healthcare Management Platform</h3>
-                        <p class="text-muted mb-4">End-to-end operations for pharmacies, clinics and hospitals — inventory, billing, prescriptions and compliance in one place.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Medical%20ERP" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pharmacy & inventory automation</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> OP / IP billing workflows</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Prescription & patient records</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST & regulatory compliance</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 2. POS -->
-            <article id="pos" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7 order-lg-2">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-upc-scan"></i></div>
-                            <span class="product-label">Product 02</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin POS</h2>
-                        <h3 class="product-tagline h5 mb-3">Lightning-fast Point-of-Sale for Retail & Hospitality</h3>
-                        <p class="text-muted mb-4">A modern POS built for Indian retail — barcode billing, offers, table management and multi-outlet control.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20POS" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5 order-lg-1">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Barcode & touch billing</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-outlet dashboards</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Restaurant table & KOT</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Offers, loyalty & vouchers</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 3. ERP -->
-            <article id="erp" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-boxes"></i></div>
-                            <span class="product-label">Product 03</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin ERP</h2>
-                        <h3 class="product-tagline h5 mb-3">Unified Enterprise Resource Planning for Growing Businesses</h3>
-                        <p class="text-muted mb-4">Bring finance, inventory, sales and operations into a single source of truth designed for Indian SMEs.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20ERP" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Finance, inventory & sales</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Role-based access & workflows</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Real-time analytics dashboards</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Modular, scale-on-demand</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 4. Finance -->
-            <article id="finance" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7 order-lg-2">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-receipt"></i></div>
-                            <span class="product-label">Product 04</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Finance</h2>
-                        <h3 class="product-tagline h5 mb-3">Precision Financial Management & Accounting Suite</h3>
-                        <p class="text-muted mb-4">Modern accounting, GST filing and audit-ready reporting for finance teams and chartered accountants.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Finance" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5 order-lg-1">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST-ready invoicing & filing</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Bank reconciliation</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch consolidation</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Audit-ready statements</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 5. Chit Fund -->
-            <article id="chit-fund" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-bank"></i></div>
-                            <span class="product-label">Product 05</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Chit Fund</h2>
-                        <h3 class="product-tagline h5 mb-3">Complete Chit Fund Management & Compliance Platform</h3>
-                        <p class="text-muted mb-4">Digitize chit operations end-to-end — subscribers, auctions, collections and statutory reporting.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Chit%20Fund" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Subscriber & group management</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Auction & bidding workflow</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Collection & receipting</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Statutory reports & filings</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 6. Pawn Broking -->
-            <article id="pawn-broking" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7 order-lg-2">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-coin"></i></div>
-                            <span class="product-label">Product 06</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Pawn Broking</h2>
-                        <h3 class="product-tagline h5 mb-3">End-to-end Pawn Broking & Gold Loan Management</h3>
-                        <p class="text-muted mb-4">Purpose-built for pawn brokers and gold loan companies — pledge, interest, renewal and auction in one system.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Pawn%20Broking" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5 order-lg-1">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pledge & item tracking</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Interest & renewal automation</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch consolidation</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Auction & recovery workflow</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 7. HRMS -->
-            <article id="hrms" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-person-badge"></i></div>
-                            <span class="product-label">Product 07</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin HRMS</h2>
-                        <h3 class="product-tagline h5 mb-3">Intelligent Human Resource &amp; Payroll Management Platform</h3>
-                        <p class="text-muted mb-4">Complete human resource, attendance, and payroll management solution designed to streamline workforce operations for growing businesses.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20HRMS" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Employee onboarding &amp; digital records</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Biometric &amp; geo-tagged attendance tracking</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Automated salary, PF &amp; ESI payroll processing</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Leave, shift &amp; performance management</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 8. Fabricare ERP -->
-            <article id="fabricare-erp" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7 order-lg-2">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-tags"></i></div>
-                            <span class="product-label">Product 08</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Fabricare ERP</h2>
-                        <h3 class="product-tagline h5 mb-3">End-to-End Laundry &amp; Dry-Cleaning Management Software</h3>
-                        <p class="text-muted mb-4">Specialized billing, garment tracking, and operations management software built for commercial laundries and dry-cleaning businesses.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Fabricare%20ERP" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5 order-lg-1">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Garment tagging, barcode &amp; order tracking</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Express billing &amp; customer SMS/WhatsApp alerts</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Pickup, delivery &amp; route scheduling</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Multi-branch &amp; franchise revenue reports</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 9. Agri ERP -->
-            <article id="agri-erp" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-tree"></i></div>
-                            <span class="product-label">Product 09</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Agri ERP</h2>
-                        <h3 class="product-tagline h5 mb-3">Smart Inventory &amp; Supply Chain ERP for Agribusinesses</h3>
-                        <p class="text-muted mb-4">Streamlined inventory, procurement, and distribution management software tailored for agricultural enterprises and agro-traders.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Agri%20ERP" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Batch-wise procurement &amp; stock management</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Farmer/vendor ledger &amp; mandi billing</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Cold storage &amp; warehouse tracking</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> GST compliance &amp; distribution analytics</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 10. Mobile Apps -->
-            <article id="mobile-apps" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7 order-lg-2">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-phone"></i></div>
-                            <span class="product-label">Product 10</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin Mobile Apps</h2>
-                        <h3 class="product-tagline h5 mb-3">Custom Android Applications for On-the-Go Business Operations</h3>
-                        <p class="text-muted mb-4">Custom Android mobile applications engineered for seamless field operations, client engagement, and real-time business tracking.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20Mobile%20Apps" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5 order-lg-1">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Real-time ERP sync &amp; field sales tracking</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Offline billing &amp; instant receipt printing</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Role-based access &amp; push notifications</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> User-friendly Tamil and English interfaces</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 11. AI Chatbot -->
-            <article id="ai-chatbot" class="card product-card p-4 p-md-5 mb-5 border-0 shadow-sm">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <div class="brand-icon"><i aria-hidden="true" class="bi bi-robot"></i></div>
-                            <span class="product-label">Product 11</span>
-                        </div>
-                        <h2 class="card-title display-6 fw-normal mb-2 text-navy">Javin AI Chatbot</h2>
-                        <h3 class="product-tagline h5 mb-3">Intelligent AI Chatbots for Customer Support &amp; Sales</h3>
-                        <p class="text-muted mb-4">Custom AI-powered chatbot software that answers customer queries, captures leads, and automates support across WhatsApp and your website.</p>
-                        <a href="https://wa.me/919962985155?text=I%20want%20a%20demo%20for%20Javin%20AI%20Chatbot" target="_blank" rel="noopener" class="btn btn-navy px-4 py-2"><i aria-hidden="true" class="bi bi-whatsapp me-2"></i> Request a demo</a>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="feature-panel p-4">
-                            <p class="feature-title mb-3">Key Features</p>
-                            <ul class="list-unstyled mb-4 text-dark small">
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> 24/7 automated replies on WhatsApp &amp; website</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Lead capture, enquiry &amp; appointment booking</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Integration with Javin ERP, POS &amp; billing data</li>
-                                <li class="mb-2 d-flex"><i aria-hidden="true" class="bi bi-check-circle-fill text-gold me-3 mt-1"></i> Conversational support in Tamil and English</li>
-                            </ul>
-                            <div class="d-flex gap-2">
-                                <span class="badge lang-badge">English</span>
-                                <span class="badge lang-badge">தமிழ்</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <div class="cta-band p-4 p-md-5 text-center">
-                <h2 class="section-header mb-2">Not sure which product fits your business?</h2>
-                <p class="mb-4 fs-5">Talk to our team on WhatsApp and we will help you choose.</p>
-                <a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener" class="btn btn-gold px-4 py-2"><i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Request a Demo</a>
-            </div>
-
         </div>
     </section>
     </main>
 
     <!-- Footer -->
-    <footer class="site-footer pt-5 pb-3" id="contact">
+    <footer class="site-footer" id="contact">
         <div class="container">
-            <div class="row mb-4 g-4">
-                <div class="col-md-6 col-lg-5">
-                    <h2 class="footer-brand h3 mb-3">Javin Corp</h2>
-                    <p style="opacity: 0.75; max-width: 400px;">Software company building business software, custom applications and AI solutions for businesses across South India — available in English and Tamil.</p>
-                    <ul class="footer-links mt-3">
-                        <li><a href="index.html">Home</a></li>
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <h2 class="footer-brand">Javin Corp</h2>
+                    <p style="max-width: 360px;">Javin Corp builds secure, customised business software, Android apps and SaaS products — in Tamil and English — for businesses of every size.</p>
+                    <div class="d-flex gap-2 mt-3">
+                        <span class="lang-badge" style="background: rgba(255,255,255,.08); color: #fff; border-color: rgba(255,255,255,.18);">English</span>
+                        <span class="lang-badge" style="background: rgba(255,255,255,.08); color: #fff; border-color: rgba(255,255,255,.18);">தமிழ்</span>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3 offset-lg-1">
+                    <h2 class="footer-heading">Explore</h2>
+                    <ul class="footer-links">
                         <li><a href="download.html">Javin Softwares — all 11 products</a></li>
+                        <li><a href="index.html#services">Custom software</a></li>
+                        <li><a href="index.html#cloud">Cloud &amp; SaaS</a></li>
+                        <li><a href="index.html#education">Education software</a></li>
+                        <li><a href="index.html#security">Security</a></li>
                         <li><a href="https://wa.me/919962985155?text=Hi%20Javin%20Corp,%20I'd%20like%20a%20demo." target="_blank" rel="noopener">Request a demo on WhatsApp</a></li>
                     </ul>
                 </div>
-                <div class="col-md-6 col-lg-6 offset-lg-1 text-md-end">
-                    <h2 class="footer-heading h5">Contact Us</h2>
+                <div class="col-sm-6 col-lg-4 footer-contact">
+                    <h2 class="footer-heading">Contact Us</h2>
                     <p class="mb-1"><i class="bi bi-telephone-fill me-2" aria-hidden="true"></i> Mobile: <a href="tel:+919962985155" class="text-white text-decoration-none">+91 99629 85155</a></p>
                     <p class="mb-1"><i class="bi bi-telephone-fill me-2" aria-hidden="true"></i> Landline: <a href="tel:+914565451413" class="text-white text-decoration-none">04565 451413</a></p>
                     <p class="mb-3"><i class="bi bi-envelope-fill me-2" aria-hidden="true"></i> contact@javincorp.co.in</p>
@@ -454,7 +528,7 @@
                         Chennai, Coimbatore, Trichy, Madurai, Tirunelveli</p>
                 </div>
             </div>
-            <div class="border-top border-secondary pt-3 text-center footer-bottom">
+            <div class="footer-bottom text-center">
                 <p class="mb-0">&copy; 2026 Javin Corp. All rights reserved. | Serving Chennai · Coimbatore · Trichy · Madurai · Tirunelveli</p>
             </div>
         </div>
@@ -466,5 +540,6 @@
     </a>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="site.js"></script>
 </body>
 </html>
