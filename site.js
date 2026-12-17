@@ -14,6 +14,31 @@
         });
     }
 
+    // Product detail modals: deep links via #p-<id>, keep URL in sync
+    if (window.bootstrap) {
+        var modals = document.querySelectorAll('.product-modal');
+        var byHash = {};
+        modals.forEach(function (m) {
+            byHash['#' + m.getAttribute('data-hash')] = m;
+            m.addEventListener('shown.bs.modal', function () {
+                var h = '#' + m.getAttribute('data-hash');
+                if (location.hash !== h && history.replaceState) history.replaceState(null, '', h);
+            });
+            m.addEventListener('hidden.bs.modal', function () {
+                if (location.hash === '#' + m.getAttribute('data-hash') && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+            });
+        });
+        var openFromHash = function () {
+            var m = byHash[location.hash];
+            if (!m) return;
+            var open = document.querySelector('.product-modal.show');
+            if (open && open !== m) bootstrap.Modal.getOrCreateInstance(open).hide();
+            bootstrap.Modal.getOrCreateInstance(m).show();
+        };
+        window.addEventListener('hashchange', openFromHash);
+        openFromHash();
+    }
+
     // Scroll reveal (skipped when reduced motion is preferred)
     var items = document.querySelectorAll('.reveal');
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
