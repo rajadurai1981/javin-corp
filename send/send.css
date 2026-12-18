@@ -14,7 +14,7 @@ body { margin: 0; font-family: var(--font); color: var(--text); background: var(
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-.qs-top { position: sticky; top: 0; z-index: 10; background: linear-gradient(150deg, var(--navy), var(--navy-deep)); color: #fff; padding: env(safe-area-inset-top) 0 0; box-shadow: 0 6px 20px rgba(9, 18, 49, .18); }
+.qs-top { position: relative; z-index: 10; background: linear-gradient(150deg, var(--navy), var(--navy-deep)); color: #fff; padding: env(safe-area-inset-top) 0 0; box-shadow: 0 6px 20px rgba(9, 18, 49, .18); }
 .qs-top-in { max-width: 720px; margin: 0 auto; display: flex; align-items: center; gap: 12px; padding: 10px 16px; }
 .qs-top img { width: 44px; height: 44px; object-fit: contain; background: #fff; border-radius: 12px; padding: 3px; }
 .qs-brand { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
