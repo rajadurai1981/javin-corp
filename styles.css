@@ -789,3 +789,6 @@ body { font-size: 1rem; }
     .card-x.acc::after { transition: none !important; }
 }
 .edu { background: #fff; }
+
+/* JVC CRM accent (cyan) */
+.a-cyan { --acc: #0e7490; --acc-dk: #155e75; --acc-2: #22d3ee; --acc-soft: #e6f6fa; }

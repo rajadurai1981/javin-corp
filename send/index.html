@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Javin Quick Send</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#0f1b3d">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Quick Send">
+    <link rel="manifest" href="/send/manifest.webmanifest">
+    <link rel="icon" type="image/png" href="/Logo_transparent.png">
+    <link rel="apple-touch-icon" href="/send/icon-180.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;family=Noto+Sans+Tamil:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/send/send.css">
+</head>
+<body>
+    <header class="qs-top">
+        <div class="qs-top-in">
+            <img src="/Logo_transparent.png" alt="Javin Corp" width="619" height="643">
+            <div class="qs-brand"><strong>Javin Quick Send</strong><span>Rajadurai J · Javin Corp</span></div>
+            <div class="qs-lang" role="group" aria-label="Message language / செய்தி மொழி">
+                <button type="button" id="lang-ta" class="on" aria-pressed="true" lang="ta">தமிழ்</button>
+                <button type="button" id="lang-en" aria-pressed="false">English</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="qs">
+        <form id="qs-form" class="qs-card" novalidate>
+            <h1 class="qs-h"><i class="bi bi-whatsapp" aria-hidden="true"></i> Send a WhatsApp intro</h1>
+
+            <label for="qs-phone" class="qs-label">Customer WhatsApp Number <span class="req" aria-hidden="true">*</span></label>
+            <div class="qs-phone">
+                <span class="qs-prefix">+91</span>
+                <input type="tel" id="qs-phone" name="phone" inputmode="numeric" autocomplete="tel" maxlength="20" placeholder="10-digit number" required aria-describedby="qs-phone-msg">
+                <button type="button" id="qs-paste" class="qs-icon-btn" aria-label="Paste number" title="Paste"><i class="bi bi-clipboard" aria-hidden="true"></i></button>
+            </div>
+            <p id="qs-phone-msg" class="qs-msg" aria-live="polite"></p>
+
+            <div class="qs-two">
+                <div>
+                    <label for="qs-name" class="qs-label">Customer Name <span class="opt">(optional)</span></label>
+                    <input type="text" id="qs-name" name="name" autocomplete="off" maxlength="60" placeholder="e.g. Kumar">
+                </div>
+                <div>
+                    <label for="qs-biz" class="qs-label">Business Name <span class="opt">(optional)</span></label>
+                    <input type="text" id="qs-biz" name="business" autocomplete="off" maxlength="80" placeholder="e.g. Sri Stores">
+                </div>
+            </div>
+
+            <span class="qs-label" id="qs-prod-label">Product</span>
+            <div class="qs-products" role="radiogroup" aria-labelledby="qs-prod-label" id="qs-products"></div>
+
+            <div class="qs-preview-head">
+                <label for="qs-preview" class="qs-label">Message Preview <span class="opt">(tap to edit)</span></label>
+                <button type="button" id="qs-reset" class="qs-link" hidden><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset</button>
+            </div>
+            <textarea id="qs-preview" rows="13" spellcheck="false"></textarea>
+
+            <button type="submit" class="qs-send" id="qs-send"><i class="bi bi-whatsapp" aria-hidden="true"></i> <span class="qs-send-txt"><span lang="ta">WhatsApp-ல் அனுப்பு</span><small>Send on WhatsApp</small></span></button>
+            <p id="qs-status" class="qs-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <section class="qs-card" aria-labelledby="qs-log-h">
+            <div class="qs-log-head">
+                <h2 id="qs-log-h" class="qs-h"><i class="bi bi-clock-history" aria-hidden="true"></i> Sent Leads</h2>
+                <div class="qs-counts"><span><b id="qs-today">0</b> today</span><span><b id="qs-all">0</b> total</span></div>
+            </div>
+            <label for="qs-search" class="visually-hidden">Search leads</label>
+            <div class="qs-search"><i class="bi bi-search" aria-hidden="true"></i><input type="search" id="qs-search" placeholder="Search leads"></div>
+            <ul id="qs-list" class="qs-list"></ul>
+            <p id="qs-empty" class="qs-empty">No leads sent yet.</p>
+            <div class="qs-log-actions">
+                <button type="button" id="qs-export" class="qs-btn navy"><i class="bi bi-file-earmark-spreadsheet" aria-hidden="true"></i> Export to CSV (Excel)</button>
+                <button type="button" id="qs-clear" class="qs-btn ghost"><i class="bi bi-trash" aria-hidden="true"></i> Clear all</button>
+            </div>
+        </section>
+
+        <details class="qs-card qs-settings" id="qs-settings">
+            <summary><i class="bi bi-gear" aria-hidden="true"></i> Settings <span class="opt">CRM webhook (optional)</span></summary>
+            <form id="qs-settings-form" novalidate>
+                <label for="qs-webhook" class="qs-label">CRM Webhook URL <span class="opt">(optional)</span></label>
+                <input type="url" id="qs-webhook" inputmode="url" autocomplete="off" placeholder="https://crm.javincorp.co.in/api/crm/webhook/lead" aria-describedby="qs-webhook-msg">
+                <p id="qs-webhook-msg" class="qs-msg" aria-live="polite"></p>
+                <label for="qs-secret" class="qs-label">API Secret <span class="opt">(optional)</span></label>
+                <div class="qs-phone">
+                    <input type="password" id="qs-secret" autocomplete="off" placeholder="Sent as X-API-Secret header">
+                    <button type="button" id="qs-eye" class="qs-icon-btn" aria-label="Show or hide API secret"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                </div>
+                <p class="qs-note">Saved only on this phone. When a webhook is set, every sent lead is also posted to it in the background.</p>
+                <div class="qs-log-actions">
+                    <button type="submit" class="qs-btn navy"><i class="bi bi-check2" aria-hidden="true"></i> Save settings</button>
+                    <button type="button" id="qs-test" class="qs-btn ghost"><i class="bi bi-send" aria-hidden="true"></i> Send test</button>
+                </div>
+                <p id="qs-settings-status" class="qs-status" role="status" aria-live="polite"></p>
+            </form>
+        </details>
+
+        <p class="qs-foot">Leads are stored in this browser only. Export to CSV regularly to keep a backup.</p>
+    </main>
+    <script src="/send/send.js"></script>
+</body>
+</html>
