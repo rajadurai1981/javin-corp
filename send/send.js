@@ -78,28 +78,19 @@
     }
 
     // ---------- message ----------
+    function greetWho(name, biz) {
+        if (name && biz) return ' ' + name + ' (' + biz + ')';
+        if (name) return ' ' + name;
+        if (biz) return ' ' + biz;
+        return '';
+    }
     function buildMessage() {
         var name = $('qs-name').value.trim(), biz = $('qs-biz').value.trim();
         var p = selectedProduct();
-        var lines;
-        if (lang === 'ta') {
-            var greet = 'வணக்கம்' + (name ? ' ' + name : '') + (biz ? ' (' + biz + ')' : '') + '! 🙏';
-            lines = [greet, '',
-                'நான் *ராஜதுரை J*, Business Navigator, *Javin Corp*.',
-                'எனது டிஜிட்டல் விசிட்டிங் கார்டு: ' + CARD, '',
-                p.noteTa, '',
-                'உங்கள் வசதிக்கேற்ப ஒரு demo காட்ட விரும்புகிறேன். மேலும் விவரங்களுக்கு என்னை அழைக்கலாம் அல்லது WhatsApp-ல் பதிலளிக்கலாம்.',
-                '', 'நன்றி!'];
-        } else {
-            var g = 'Hello' + (name ? ' ' + name : '') + (biz ? ' (' + biz + ')' : '') + '! 🙏';
-            lines = [g, '',
-                'I am *Rajadurai J*, Business Navigator, *Javin Corp*.',
-                'My digital visiting card: ' + CARD, '',
-                p.noteEn, '',
-                'I would be happy to show you a demo at your convenience. For more details, please call me or reply here on WhatsApp.',
-                '', 'Thank you!'];
-        }
-        return lines.join('\n');
+        var hello = lang === 'ta' ? 'வணக்கம்' : 'Hello';
+        var product = lang === 'ta' ? p.ta : p.en;
+        var brand = p.id === 'general' ? '*Javin Corp*' : '*Javin Corp* — ' + product;
+        return [hello + greetWho(name, biz) + ',', '', brand, CARD].join('\n');
     }
     function refreshPreview(force) {
         if (edited && !force) return;
